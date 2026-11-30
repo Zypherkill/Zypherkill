@@ -12,8 +12,6 @@ The spark for UI/UX came from an unexpected place: World of Warcraft. I started 
 
 These days I focus on building clean, responsive frontends with React and TypeScript, while also being comfortable setting up solid backends when needed — most recently with Python and FastAPI.
 
----
-
 ## Tech Stack
 
 ### Frontend

@@ -4,8 +4,6 @@ I'm a web developer from Värmland, Sweden — graduated in the summer of 2026. 
 
 When I'm not coding, I'm on the tennis court coaching adults and high school students.
 
----
-
 ## About Me
 
 My journey into tech started about 10 years ago when I built my first gaming PC and fell in love with computer hardware. That curiosity quickly expanded into software — and eventually into programming.
